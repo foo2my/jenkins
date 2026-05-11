@@ -1,0 +1,17 @@
+replicaCount: 1
+image:
+  registry: "ghcr.io"
+  repository: "foo2my/kbot"
+  pullPolicy: IfNotPresent
+  tag: "v0.1.0-274ddd0"   #update version v0.1.0-274ddd0
+  os: linux
+  arch: amd64
+  parameter: go
+# Додатково визначте секцію для токену TELE_TOKEN
+secret:
+  name: "kbot"
+  env: "TELE_TOKEN"
+  key: "token"
+  value: "ODc5NjY2OTMwMDpBQUVDTC12al9sTUpELTRGRWw3R1EydWE1emJyVGRfUXYyWQo=="
+securityContext:
+  privileged: true
